@@ -1,5 +1,6 @@
 # Hello World! First program:
-use java.lang.*;
+
+``use java.lang.*;
 
 sub say : void {
 	System->out->println[ $0#0 ];
@@ -12,5 +13,5 @@ main{
 		Hacking		=> 'Just For Fun ;)' 
 	};
 		
-	say[ + '`Language, ' $life\Hacking '`' ];
+	say[ + '`Language, ' $life\Hacking '`' ];``
 
